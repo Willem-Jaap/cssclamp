@@ -36,7 +36,7 @@ const Header = () => {
                             type="button"
                             className="flex h-8 items-center gap-2 rounded-md bg-neutral-950 px-3 text-sm font-medium text-white transition-colors hover:bg-neutral-800 max-sm:w-8 max-sm:justify-center max-sm:px-0">
                             <SparklesIcon size={14} />
-                            <span className="max-sm:sr-only">Agent skill</span>
+                            <span className="max-sm:sr-only">Agent skills</span>
                         </button>
                     </SkillPopover>
                     <ThemeToggle />

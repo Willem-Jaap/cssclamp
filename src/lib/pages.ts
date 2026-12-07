@@ -72,6 +72,18 @@ export const guides: PageLink[] = [
         text: 'Fluid font sizes and spacing in Tailwind CSS v4 and v3.',
     },
     {
+        href: '/tailwind-fluid-spacing',
+        label: 'Tailwind fluid spacing',
+        title: 'Fluid spacing in Tailwind CSS',
+        text: 'A shared scale for fluid padding, margins and gaps in Tailwind CSS v4 and v3.',
+    },
+    {
+        href: '/agent-skills',
+        label: 'Agent skills',
+        title: 'CSS Clamp agent skills',
+        text: 'Install the css-clamp and tailwind-spacing skills for your coding agent.',
+    },
+    {
         href: '/deepdive',
         label: 'Deep dive',
         title: 'The maths behind clamp()',

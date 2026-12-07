@@ -131,6 +131,10 @@ const Page = () => {
             <h2>Further reading</h2>
             <ul>
                 <li>
+                    <Link href="/tailwind-fluid-spacing">Fluid spacing in Tailwind CSS</Link> covers
+                    shared padding, margin and gap tokens.
+                </li>
+                <li>
                     <Link href="/deepdive">The deep dive</Link>: the maths, zoom and accessibility,
                     and container units.
                 </li>

@@ -79,6 +79,10 @@ const Page = () => {
                     <Link href="/fluid-type-scale-generator">fluid type scale generator</Link>{' '}
                     creates a whole scale at once.
                 </p>
+                <p>
+                    To build a shared scale for padding and gaps, follow the{' '}
+                    <Link href="/tailwind-fluid-spacing">Tailwind fluid spacing guide</Link>.
+                </p>
             </section>
         </GeneratorPage>
     );

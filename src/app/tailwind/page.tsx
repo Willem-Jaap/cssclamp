@@ -48,6 +48,10 @@ const Page = () => {
                 All values on this page come from the <Link href="/">clamp() generator</Link>. Set
                 your sizes there and paste the result into any of the examples below.
             </p>
+            <p>
+                For a shared scale for padding, margins and gaps, see the{' '}
+                <Link href="/tailwind-fluid-spacing">Tailwind fluid spacing guide</Link>.
+            </p>
 
             <h2>1. Arbitrary values</h2>
             <p>

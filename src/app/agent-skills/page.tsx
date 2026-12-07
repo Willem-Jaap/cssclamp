@@ -1,0 +1,95 @@
+import type { Metadata } from 'next';
+import Link from 'next/link';
+
+import Faq, { type FaqItem } from '~/components/content/faq';
+import Prose from '~/components/content/prose';
+
+import { pageMetadata, site } from '~/lib/site';
+
+const description =
+    'Install the CSS Clamp agent skills for Codex, Claude Code and Cursor. Generate fluid CSS clamp() values and Tailwind CSS spacing scales with bundled scripts.';
+
+const faq: FaqItem[] = [
+    {
+        question: 'Can I install just the Tailwind spacing skill?',
+        answer: 'Yes. Run npx skills add Willem-Jaap/cssclamp --skill tailwind-spacing to select only that skill. Its script and calculator are bundled with it.',
+    },
+    {
+        question: 'Do the agent skills add a dependency to my website?',
+        answer: 'The skills run in your coding agent’s environment. Their scripts print CSS or Tailwind configuration for you to use in your project.',
+    },
+    {
+        question: 'Do I need Node.js to generate a scale?',
+        answer: 'The bundled command-line scripts use Node.js. For a single fluid value in the browser, you can use the CSS Clamp generators.',
+    },
+];
+
+const Page = () => {
+    return (
+        <Prose
+            eyebrow="Coding agents"
+            title="CSS Clamp agent skills"
+            lede="Give your coding agent a calculator for fluid CSS values and a generator for Tailwind spacing scales."
+            article={{ path: '/agent-skills', description }}>
+            <h2>How do you install the CSS Clamp skills?</h2>
+            <p>
+                Run the skills CLI from your project and select <code>css-clamp</code>,{' '}
+                <code>tailwind-spacing</code> or both. The installer lets you choose a supported
+                agent such as Codex, Claude Code or Cursor.
+            </p>
+            <pre>
+                <code>npx skills add Willem-Jaap/cssclamp</code>
+            </pre>
+
+            <h2>When should you use the css-clamp skill?</h2>
+            <p>
+                Use <code>css-clamp</code> for individual fluid lengths or a type scale. Its
+                calculator turns two sizes and two widths into a rem-based <code>clamp()</code>{' '}
+                value for a viewport or container.
+            </p>
+            <pre>
+                <code>Make the main heading scale from 36px to 64px between 360px and 1440px.</code>
+            </pre>
+            <p>
+                See the <Link href="/guide">CSS clamp() guide</Link> for how the preferred value
+                works and when to use it.
+            </p>
+
+            <h2>When should you use the tailwind-spacing skill?</h2>
+            <p>
+                Use <code>tailwind-spacing</code> for a shared scale of fluid padding, margins and
+                gaps. It generates named steps and adjacent pairs as Tailwind v4 <code>@theme</code>{' '}
+                tokens, Tailwind v3 config entries or plain CSS custom properties.
+            </p>
+            <pre>
+                <code>{`Add a Tailwind v4 fluid spacing scale from 360px to 1440px.
+Use 16px to 20px for the base step and apply s-m to the page gutters.`}</code>
+            </pre>
+            <p>
+                To generate the scale yourself, run this from the installed{' '}
+                <code>tailwind-spacing</code> skill directory.
+            </p>
+            <pre>
+                <code>{`node scripts/tailwind-spacing.mjs --min-base 16 --max-base 20 \\
+  --ratio 1.25 --format v4`}</code>
+            </pre>
+            <p>
+                The <Link href="/tailwind-fluid-spacing">Tailwind fluid spacing guide</Link> shows
+                how to use the output. Both skill files are available in the{' '}
+                <Link href={`${site.github}/tree/master/skills`}>CSS Clamp repository</Link>.
+            </p>
+
+            <div className="not-prose mt-16">
+                <Faq title="What else should you know about the agent skills?" items={faq} />
+            </div>
+        </Prose>
+    );
+};
+
+export const metadata: Metadata = pageMetadata({
+    title: 'CSS Clamp Agent Skills for Fluid CSS and Tailwind Spacing',
+    description,
+    path: '/agent-skills',
+});
+
+export default Page;
