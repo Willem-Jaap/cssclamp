@@ -13,7 +13,7 @@ Read a box tree from a JSON file or stdin. See SKILL.md for the formula.
   Text: { "text": "Seats", "size": 12 } or { "lines": 2, "size": 16 }
         Set "pair": true if this text belongs with the text before it.
 
-  --format <tailwind|px|rem>  Tailwind classes (default) or CSS on a 4px grid
+  --format <tailwind|px|rem>  Tailwind classes (default) or the same steps as CSS lengths
   --unit <length>            Tailwind spacing base (default 0.25rem)
   --root <px>                Root font size for rem conversion (default 16)
   --params <json>            Override k, alpha, nesting, gapRatio, tight, loose, beta or cap
@@ -134,14 +134,13 @@ const main = () => {
     const root = Number(values.root);
     if (!isPositive(root)) throw new Error('--root must be a positive number.');
 
-    const tailwind = format === 'tailwind';
-    const unit = tailwind ? toPx(values.unit, root) : 4;
+    const unit = toPx(values.unit, root);
     const params = readParams(values.params);
     const file = positionals[0];
     const tree = JSON.parse(readFileSync(file && file !== '-' ? file : 0, 'utf8'));
     validateBox(tree, 'The root box');
 
-    const snap = (px, cap) => snapToSpacing(px, unit, tailwind, cap);
+    const snap = (px, cap) => snapToSpacing(px, unit, cap);
     print(solve(tree, params, snap), format, root);
 };
 

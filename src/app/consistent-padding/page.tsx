@@ -16,7 +16,7 @@ const faq: FaqItem[] = [
     },
     {
         question: 'Can I calculate padding without Tailwind CSS?',
-        answer: 'Yes. Run the fix-spacing script with --format px or --format rem to get CSS padding and gap values on a 4px grid.',
+        answer: 'Yes. Run the fix-spacing script with --format px or --format rem to get CSS padding and gap values on the same scale as the Tailwind classes.',
     },
     {
         question: 'Should I apply this formula to buttons and inputs?',

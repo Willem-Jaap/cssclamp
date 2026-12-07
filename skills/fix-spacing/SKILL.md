@@ -10,15 +10,15 @@ gaps. Run the bundled Node script to snap each result to a spacing step.
 
 ## Formula
 
-| Term                 | Rule                                                                                                                                    | Default                                                                                                             |
-| -------------------- | --------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
-| Box type size        | Average the font sizes across their lines. Count each child box as one line at its own average size.                                    |                                                                                                                     |
-| Padding from content | `k × size × (1 + α × log₂(lines))`. Use at least one line in the logarithm.                                                             | `k = 0.75`, `α = 0.6`                                                                                               |
-| Padding around boxes | Take the larger of the content padding and `r ×` the largest child padding.                                                             | `r = 1.5`                                                                                                           |
-| Gap beside a box     | `g ×` the largest child padding in the group.                                                                                           | `g = 1.1`                                                                                                           |
-| Gap between texts    | `t ×` the font size **after** the gap `× (1 + β × log₂(lines))`. Use the combined lines on both sides minus one, with a minimum of one. | Pair `t = 0.25`, block `t = 1.5`, `β = 0.6`                                                                         |
-| Padding cap          | Limit padding before snapping and keep it within the cap.                                                                               | 48px                                                                                                                |
-| Spacing steps        | Snap to the nearest step. At a midpoint, use the smaller step.                                                                          | Tailwind steps: 0, 0.5 to 3.5 in half steps, 4 to 12 in whole steps, then 14, 16, 20 and 24. Plain CSS: a 4px grid. |
+| Term                 | Rule                                                                                                                                    | Default                                                                                                                     |
+| -------------------- | --------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| Box type size        | Average the font sizes across their lines. Count each child box as one line at its own average size.                                    |                                                                                                                             |
+| Padding from content | `k × size × (1 + α × log₂(lines))`. Use at least one line in the logarithm.                                                             | `k = 0.75`, `α = 0.6`                                                                                                       |
+| Padding around boxes | Take the larger of the content padding and `r ×` the largest child padding.                                                             | `r = 1.5`                                                                                                                   |
+| Gap beside a box     | `g ×` the largest child padding in the group.                                                                                           | `g = 1.1`                                                                                                                   |
+| Gap between texts    | `t ×` the font size **after** the gap `× (1 + β × log₂(lines))`. Use the combined lines on both sides minus one, with a minimum of one. | Pair `t = 0.25`, block `t = 1.5`, `β = 0.6`                                                                                 |
+| Padding cap          | Limit padding before snapping and keep it within the cap.                                                                               | 48px                                                                                                                        |
+| Spacing steps        | Snap to the nearest step. At a midpoint, use the smaller step.                                                                          | Tailwind steps: 0, 0.5 to 3.5 in half steps, 4 to 12 in whole steps, then 14, 16, 20 and 24. Plain CSS uses the same steps. |
 
 Mark the second text of a **pair** with `"pair": true`. Examples include a
 heading and subheading, a label and value, or a figure and caption. Use the
@@ -73,7 +73,7 @@ widths and deliberate spacing exceptions alone.
     The default `--format tailwind` prints classes such as `p-5` and
     `gap-1.5`. For a custom Tailwind v4 base, pass its computed value with
     `--unit 5px` or its rem value with `--unit 0.3125rem`. Use `--format px`
-    or `--format rem` for plain CSS on a 4px grid. Rem conversion uses a 16px
+    or `--format rem` for the same steps as plain CSS lengths. Rem conversion uses a 16px
     root by default. Pass `--root` in px if the project uses a different root.
 
 6. **Compare and apply.** Compare current padding and gaps with the output.

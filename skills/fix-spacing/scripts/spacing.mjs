@@ -13,17 +13,12 @@ const tailwindSteps = [
     0, 0.5, 1, 1.5, 2, 2.5, 3, 3.5, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 16, 20, 24,
 ];
 
-export const snapToSpacing = (px, unit, tailwind, cap = Infinity) => {
+export const snapToSpacing = (px, unit, cap = Infinity) => {
     let step = 0;
-    if (tailwind) {
-        for (const candidate of tailwindSteps) {
-            const length = candidate * unit;
-            if (length > cap) break;
-            if (Math.abs(length - px) < Math.abs(step * unit - px)) step = candidate;
-        }
-    } else {
-        // Use the lower step at an exact midpoint, as in the Tailwind scale.
-        step = Math.min(Math.ceil(px / unit - 0.5), Math.floor(cap / unit));
+    for (const candidate of tailwindSteps) {
+        const length = candidate * unit;
+        if (length > cap) break;
+        if (Math.abs(length - px) < Math.abs(step * unit - px)) step = candidate;
     }
     return { step, px: step * unit };
 };
