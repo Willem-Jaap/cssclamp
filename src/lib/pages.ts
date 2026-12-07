@@ -78,16 +78,16 @@ export const guides: PageLink[] = [
         text: 'A shared scale for fluid padding, margins and gaps in Tailwind CSS v4 and v3.',
     },
     {
-        href: '/consistent-padding',
-        label: 'Card padding',
-        title: 'How much padding should a card have?',
-        text: 'Calculate consistent padding and gaps from the content inside each box.',
+        href: '/how-to-determine-spacing',
+        label: 'UI spacing',
+        title: 'How to determine spacing in UI design',
+        text: 'Calculate consistent padding and gaps with visual examples for cards, rows and dialogs.',
     },
     {
         href: '/agent-skills',
         label: 'Agent skills',
         title: 'CSS Clamp agent skills',
-        text: 'Install coding agent skills for fluid CSS, Tailwind scales and consistent card padding.',
+        text: 'Install coding agent skills for fluid CSS, Tailwind scales and consistent UI spacing.',
     },
     {
         href: '/deepdive',

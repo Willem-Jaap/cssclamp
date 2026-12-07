@@ -1,0 +1,144 @@
+.stage {
+    background-color: var(--color-canvas);
+    background-image: radial-gradient(var(--color-dot) 1px, transparent 1px);
+    background-size: 16px 16px;
+    padding: 1rem 0.75rem;
+    color: var(--color-neutral-950);
+    --hatching: repeating-linear-gradient(
+        135deg,
+        var(--color-primary-200) 0 1px,
+        transparent 1px 5px
+    );
+    --gap-tint: color-mix(in srgb, var(--color-primary-300) 26%, var(--color-white));
+}
+
+@media (min-width: 40rem) {
+    .stage {
+        padding: 1.5rem;
+    }
+}
+
+.surface {
+    position: relative;
+    border-radius: 0.625rem;
+    background: var(--color-white);
+    box-shadow: 0 0 0 1px var(--color-line);
+    padding: var(--inset);
+}
+
+.surface .surface {
+    background: var(--color-canvas);
+}
+
+.row {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(0, 1fr);
+}
+
+.row > .slot > .surface {
+    height: 100%;
+}
+
+.stack {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+}
+
+.slot {
+    position: relative;
+    min-inline-size: 0;
+}
+
+.padding,
+.gap {
+    position: absolute;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.padding {
+    inset: 0;
+    border-radius: inherit;
+    background:
+        var(--hatching) top / 100% var(--inset) no-repeat,
+        var(--hatching) bottom / 100% var(--inset) no-repeat,
+        var(--hatching) left / var(--inset) 100% no-repeat,
+        var(--hatching) right / var(--inset) 100% no-repeat;
+}
+
+.stack > .slot > .gap {
+    inset-inline: 0;
+    inset-block-end: 100%;
+    block-size: var(--band);
+}
+
+.row > .slot > .gap {
+    inset-block: 0;
+    inset-inline-end: 100%;
+    inline-size: var(--band);
+}
+
+.gap {
+    z-index: 2;
+    background: var(--gap-tint);
+}
+
+.tag {
+    position: absolute;
+    z-index: 1;
+    border-radius: 0.25rem;
+    padding: 0.125rem 0.25rem;
+    background: var(--color-neutral-950);
+    color: var(--color-white);
+    font: 0.625rem/1.125 var(--font-mono);
+    white-space: nowrap;
+}
+
+.padding > .tag {
+    inset-block-end: 0;
+    inset-inline-end: 0.375rem;
+}
+
+.stack > .slot > .gap > .tag {
+    inset-block-start: 50%;
+    inset-inline-end: 0;
+    transform: translateY(-50%);
+}
+
+.surface:has(.status) .stack > .slot > .gap > .tag {
+    inset-inline-end: 2rem;
+}
+
+.row > .slot > .gap > .tag {
+    inset-block-start: 0;
+    inset-inline-start: 50%;
+    transform: translateX(-50%);
+}
+
+[data-overlay='false'] .padding,
+[data-overlay='false'] .gap {
+    display: none;
+}
+
+.toggleState {
+    color: var(--color-neutral-500);
+}
+
+[data-active='true'] .toggleState {
+    color: var(--color-neutral-950);
+}
+
+.status {
+    position: absolute;
+    inset-inline-end: 0;
+    inset-block-start: 0;
+    display: inline-flex;
+    align-items: center;
+    block-size: 1.25rem;
+    padding-inline: 0.375rem;
+    border-radius: 999px;
+    background: var(--color-primary-50);
+    color: var(--color-neutral-950);
+    font-size: 0.75rem;
+}

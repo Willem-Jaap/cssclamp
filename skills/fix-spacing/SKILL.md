@@ -6,7 +6,8 @@ description: Derive consistent padding and gaps from the content inside cards, d
 # Fix spacing
 
 Use font sizes, rendered line counts and nested boxes to calculate padding and
-gaps. Run the bundled Node script to snap each result to a spacing step.
+gaps. Run the bundled Node script to snap each result to a spacing step. See the
+[UI spacing guide](https://cssclamp.com/how-to-determine-spacing) for worked examples.
 
 ## Formula
 

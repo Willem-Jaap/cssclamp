@@ -18,7 +18,7 @@ Guides on [how clamp() works](https://cssclamp.com/guide), [the maths behind it]
 
 - [`css-clamp`](skills/css-clamp/SKILL.md) calculates fluid `clamp()` values for typography, spacing and layout.
 - [`tailwind-spacing`](skills/tailwind-spacing/SKILL.md) generates fluid spacing scales for Tailwind CSS v4 and v3, with named steps and pairs such as `s-m`.
-- [`fix-spacing`](skills/fix-spacing/SKILL.md) calculates padding and gaps from the content in each box, with Tailwind or plain CSS output.
+- [`fix-spacing`](skills/fix-spacing/SKILL.md) calculates padding and gaps from the content in each box, with Tailwind or plain CSS output. See the [UI spacing guide](https://cssclamp.com/how-to-determine-spacing) for worked examples.
 
 Install the skills for Claude Code, Codex, Cursor and other agents with the [skills CLI](https://skills.sh).
 

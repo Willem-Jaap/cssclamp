@@ -29,7 +29,7 @@ const Page = () => {
         <Prose
             eyebrow="Coding agents"
             title="CSS Clamp agent skills"
-            lede="Give your coding agent scripts for fluid CSS values, Tailwind spacing scales and consistent card padding."
+            lede="Give your coding agent scripts for fluid CSS values, Tailwind spacing scales and consistent UI spacing."
             article={{ path: '/agent-skills', description }}>
             <h2>How do you install the CSS Clamp skills?</h2>
             <p>
@@ -80,9 +80,9 @@ Use 16px to 20px for the base step and apply fluid-s-m to the page gutters.`}</c
 
             <h2>When should you use the fix-spacing skill?</h2>
             <p>
-                Use <code>fix-spacing</code> when a card feels cramped or gaps vary across
-                components. It uses font sizes, rendered lines and nested boxes to calculate padding
-                and gaps in Tailwind classes, px or rem.
+                Use <code>fix-spacing</code> when padding or gaps vary across components. It uses
+                font sizes, rendered lines and nested boxes to calculate padding and gaps in
+                Tailwind classes, px or rem.
             </p>
             <pre>
                 <code>
@@ -90,8 +90,8 @@ Use 16px to 20px for the base step and apply fluid-s-m to the page gutters.`}</c
                 </code>
             </pre>
             <p>
-                See the worked example in the{' '}
-                <Link href="/consistent-padding">card padding guide</Link>. All three skills are
+                See the worked examples in the{' '}
+                <Link href="/how-to-determine-spacing">UI spacing guide</Link>. All three skills are
                 available in the{' '}
                 <Link href={`${site.github}/tree/master/skills`}>CSS Clamp repository</Link>.
             </p>
