@@ -16,7 +16,7 @@ const faq: FaqItem[] = [
     },
     {
         question: 'Can I use a fluid spacing token for negative margins?',
-        answer: 'Yes. Use the negative margin utility, for example -mx-s-m. Tailwind negates the resolved spacing value, so the margin grows in magnitude as the clamp() grows.',
+        answer: 'Yes. Use the negative margin utility, for example -mx-fluid-s-m. Tailwind negates the resolved spacing value, so the margin grows in magnitude as the clamp() grows.',
     },
     {
         question: 'Should every gap and padding value be fluid?',
@@ -41,9 +41,9 @@ const Page = () => {
             <p>
                 For example, start at 16px and end at 20px for <code>s</code>. Multiply both by 1.25
                 to get 20px and 25px for <code>m</code>. Over a range of 360px to 1440px, a{' '}
-                <code>gap-s</code> would grow from 16px to 20px and a <code>px-s-m</code> gutter
-                would grow from 16px to 25px, assuming a 16px root font size. The examples below
-                round each result to three decimals.
+                <code>gap-fluid-s</code> would grow from 16px to 20px and a{' '}
+                <code>px-fluid-s-m</code> gutter would grow from 16px to 25px, assuming a 16px root
+                font size. The examples below round each result to three decimals.
             </p>
             <p>
                 Use the <Link href="/spacing-clamp-generator">spacing clamp() generator</Link> to
@@ -55,21 +55,27 @@ const Page = () => {
             <p>
                 Add <code>--spacing-*</code> variables to <code>@theme</code> in the stylesheet that
                 imports Tailwind. Tailwind uses those lengths when it generates classes such as{' '}
-                <code>gap-s</code>, <code>mb-m</code> and <code>px-s-m</code>.
+                <code>gap-fluid-s</code>, <code>mb-fluid-m</code> and <code>px-fluid-s-m</code>.
             </p>
             <pre>
                 <code>{`@import 'tailwindcss';
 
 @theme {
-    --spacing-s: clamp(1rem, 0.917rem + 0.37vw, 1.25rem);
-    --spacing-m: clamp(1.25rem, 1.146rem + 0.463vw, 1.563rem);
-    --spacing-s-m: clamp(1rem, 0.813rem + 0.833vw, 1.563rem);
+    --spacing-fluid-s: clamp(1rem, 0.917rem + 0.37vw, 1.25rem);
+    --spacing-fluid-m: clamp(1.25rem, 1.146rem + 0.463vw, 1.563rem);
+    --spacing-fluid-s-m: clamp(1rem, 0.813rem + 0.833vw, 1.563rem);
 }`}</code>
             </pre>
             <p>
                 Keep the existing <code>--spacing</code> base when adding named tokens. Numeric
                 utilities such as <code>p-4</code> typically multiply that base by four, so changing
                 it can alter many existing classes.
+            </p>
+            <p>
+                Prefix the names, for example with <code>fluid-</code>. Tailwind v4 sizing utilities
+                such as <code>max-w-*</code> check <code>--spacing-*</code> before{' '}
+                <code>--container-*</code>, so a token called <code>--spacing-2xl</code> would
+                quietly change what <code>max-w-2xl</code> means.
             </p>
 
             <h2>How do you add fluid spacing in Tailwind CSS v3?</h2>
@@ -81,14 +87,14 @@ const Page = () => {
             <pre>
                 <code>{`// Inside theme.extend in tailwind.config.js
 spacing: {
-    s: 'clamp(1rem, 0.917rem + 0.37vw, 1.25rem)',
-    m: 'clamp(1.25rem, 1.146rem + 0.463vw, 1.563rem)',
-    's-m': 'clamp(1rem, 0.813rem + 0.833vw, 1.563rem)',
+    'fluid-s': 'clamp(1rem, 0.917rem + 0.37vw, 1.25rem)',
+    'fluid-m': 'clamp(1.25rem, 1.146rem + 0.463vw, 1.563rem)',
+    'fluid-s-m': 'clamp(1rem, 0.813rem + 0.833vw, 1.563rem)',
 },`}</code>
             </pre>
             <p>The markup is the same in both versions.</p>
             <pre>
-                <code>{`<section class="grid gap-s px-s-m">
+                <code>{`<section class="grid gap-fluid-s px-fluid-s-m">
     <div>First item</div>
     <div>Second item</div>
 </section>`}</code>

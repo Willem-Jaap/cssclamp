@@ -96,13 +96,13 @@ const main = () => {
     });
 
     if (format === 'v3') {
-        const lines = entries.map(([name, value]) => `    '${name}': '${value}',`);
+        const lines = entries.map(([name, value]) => `    'fluid-${name}': '${value}',`);
         console.log(['spacing: {', ...lines, '},'].join('\n'));
         return;
     }
 
     const selector = format === 'v4' ? '@theme' : ':root';
-    const lines = entries.map(([name, value]) => `    --spacing-${name}: ${value};`);
+    const lines = entries.map(([name, value]) => `    --spacing-fluid-${name}: ${value};`);
     console.log([`${selector} {`, ...lines, '}'].join('\n'));
 };
 

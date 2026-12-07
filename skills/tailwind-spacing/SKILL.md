@@ -31,21 +31,26 @@ node scripts/tailwind-spacing.mjs --min-base 16 --max-base 20 --ratio 1.25 --for
 ## Apply the values
 
 In Tailwind CSS v4, place the generated `@theme` block in the stylesheet that
-imports Tailwind. For example, the default `s-m` token gives you `px-s-m`,
-`gap-s-m` and `m-s-m`.
+imports Tailwind. For example, the default `s-m` token gives you `px-fluid-s-m`,
+`gap-fluid-s-m` and `m-fluid-s-m`.
 
 ```css
 @import 'tailwindcss';
 
 @theme {
-    --spacing-s-m: clamp(1rem, 0.813rem + 0.833vw, 1.563rem);
+    --spacing-fluid-s-m: clamp(1rem, 0.813rem + 0.833vw, 1.563rem);
 }
 ```
 
 Leave v4's `--spacing` base alone when adding named steps. Numeric utilities
 such as `p-4` typically compute `calc(var(--spacing) * 4)`, so changing the
 base affects existing padding, gaps and sizing. A named token like
-`--spacing-s-m` supplies its own length.
+`--spacing-fluid-s-m` supplies its own length.
+
+Keep the `fluid-` prefix. In v4, sizing utilities such as `w-*` and `max-w-*`
+look up `--spacing-*` before `--container-*`, so an unprefixed `--spacing-xs`,
+`--spacing-2xl` or `--spacing-3xl` would silently turn `max-w-2xl` into a
+spacing value. The prefix also keeps the steps clear of v3 names like `xs`.
 
 In Tailwind CSS v3, merge the generated entries into `theme.extend.spacing` in
 the existing `tailwind.config.js`. This adds the same named utilities alongside
@@ -54,7 +59,7 @@ the defaults.
 ```js
 // Inside theme.extend
 spacing: {
-    's-m': 'clamp(1rem, 0.813rem + 0.833vw, 1.563rem)',
+    'fluid-s-m': 'clamp(1rem, 0.813rem + 0.833vw, 1.563rem)',
 },
 ```
 

@@ -32,7 +32,7 @@ You can also install the CSS Clamp plugin from the Claude Code marketplace.
 /plugin install css-clamp@cssclamp
 ```
 
-Try asking “Make the h1 fluid from 36px to 64px” or “Add a fluid Tailwind v4 spacing scale and use `s-m` for the page gutters.” Find more examples on the [agent skills page](https://cssclamp.com/agent-skills).
+Try asking “Make the h1 fluid from 36px to 64px” or “Add a fluid Tailwind v4 spacing scale and use `fluid-s-m` for the page gutters.” Find more examples on the [agent skills page](https://cssclamp.com/agent-skills).
 
 ## Development
 

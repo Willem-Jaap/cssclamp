@@ -63,7 +63,7 @@ const Page = () => {
             </p>
             <pre>
                 <code>{`Add a Tailwind v4 fluid spacing scale from 360px to 1440px.
-Use 16px to 20px for the base step and apply s-m to the page gutters.`}</code>
+Use 16px to 20px for the base step and apply fluid-s-m to the page gutters.`}</code>
             </pre>
             <p>
                 To generate the scale yourself, run this from the installed{' '}
