@@ -16,7 +16,7 @@ const Slider = forwardRef<
         <SliderPrimitive.Track className="relative h-1.5 w-full grow overflow-hidden rounded-full bg-line">
             <SliderPrimitive.Range className="absolute h-full rounded-full bg-neutral-950" />
         </SliderPrimitive.Track>
-        <SliderPrimitive.Thumb className="block size-4 cursor-grab rounded-full border border-line bg-white shadow-sm transition-shadow focus-visible:ring-4 focus-visible:ring-neutral-950/10 focus-visible:outline-hidden active:cursor-grabbing disabled:pointer-events-none disabled:opacity-50" />
+        <SliderPrimitive.Thumb className="block size-4 cursor-grab rounded-full border-2 border-neutral-950 bg-white shadow-sm transition-shadow focus-visible:ring-4 focus-visible:ring-neutral-950/10 focus-visible:outline-hidden active:cursor-grabbing disabled:pointer-events-none disabled:opacity-50" />
     </SliderPrimitive.Root>
 ));
 Slider.displayName = SliderPrimitive.Root.displayName;
