@@ -73,7 +73,9 @@ const FloatingSponsor = () => {
             }}
             className={cn(
                 // A one-row bar along the bottom on small screens, a card in the corner from lg up.
-                'fixed inset-x-[clamp(1rem,_0.25rem_+_3.125vw,_4rem)] bottom-3 z-40 flex animate-in items-center gap-2 rounded-xl border border-line bg-white/90 p-1.5 shadow-[0_12px_32px_-12px_rgb(0_0_0/0.18)] backdrop-blur transition-[opacity,translate] duration-300 fade-in slide-in-from-bottom-2 lg:right-[calc(clamp(1rem,_0.25rem_+_3.125vw,_4rem)+0.75rem)] lg:bottom-7 lg:left-auto lg:w-80 lg:flex-col-reverse lg:items-stretch lg:gap-0',
+                'fixed inset-x-[clamp(1rem,_0.25rem_+_3.125vw,_4rem)] bottom-3 z-40 flex animate-in items-center gap-2 rounded-xl border border-line bg-white/90 p-1.5 shadow-[0_12px_32px_-12px_rgb(0_0_0/0.18)] backdrop-blur transition-[opacity,translate] duration-300 fade-in slide-in-from-bottom-2 lg:right-6 lg:bottom-6 lg:left-auto lg:w-80 lg:flex-col-reverse lg:items-stretch lg:gap-0',
+                // On generator pages, tuck the card inside the settings panel instead of the page corner.
+                'lg:[body:has([data-generator])_&]:right-[calc(clamp(1rem,_0.25rem_+_3.125vw,_4rem)+0.75rem)] lg:[body:has([data-generator])_&]:bottom-7',
                 footerVisible && 'pointer-events-none translate-y-2 opacity-0',
             )}>
             <Link
