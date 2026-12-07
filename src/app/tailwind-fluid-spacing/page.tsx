@@ -50,6 +50,11 @@ const Page = () => {
                 preview a single step, or generate the full scale with the{' '}
                 <Link href="/agent-skills">Tailwind spacing skill</Link>.
             </p>
+            <p>
+                If you need sizes to start from, work out{' '}
+                <Link href="/consistent-padding">how much padding your cards need</Link> at each end
+                of the range.
+            </p>
 
             <h2>How do you add fluid spacing in Tailwind CSS v4?</h2>
             <p>

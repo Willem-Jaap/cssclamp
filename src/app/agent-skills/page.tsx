@@ -7,7 +7,7 @@ import Prose from '~/components/content/prose';
 import { pageMetadata, site } from '~/lib/site';
 
 const description =
-    'Install the CSS Clamp agent skills for Codex, Claude Code and Cursor. Generate fluid CSS clamp() values and Tailwind CSS spacing scales with bundled scripts.';
+    'Install the CSS Clamp agent skills for Codex, Claude Code and Cursor. Calculate fluid CSS values, generate Tailwind spacing scales and fix inconsistent padding.';
 
 const faq: FaqItem[] = [
     {
@@ -29,13 +29,13 @@ const Page = () => {
         <Prose
             eyebrow="Coding agents"
             title="CSS Clamp agent skills"
-            lede="Give your coding agent a calculator for fluid CSS values and a generator for Tailwind spacing scales."
+            lede="Give your coding agent scripts for fluid CSS values, Tailwind spacing scales and consistent card padding."
             article={{ path: '/agent-skills', description }}>
             <h2>How do you install the CSS Clamp skills?</h2>
             <p>
                 Run the skills CLI from your project and select <code>css-clamp</code>,{' '}
-                <code>tailwind-spacing</code> or both. The installer lets you choose a supported
-                agent such as Codex, Claude Code or Cursor.
+                <code>tailwind-spacing</code> and <code>fix-spacing</code> as needed. The installer
+                lets you choose a supported agent such as Codex, Claude Code or Cursor.
             </p>
             <pre>
                 <code>npx skills add Willem-Jaap/cssclamp</code>
@@ -75,7 +75,24 @@ Use 16px to 20px for the base step and apply fluid-s-m to the page gutters.`}</c
             </pre>
             <p>
                 The <Link href="/tailwind-fluid-spacing">Tailwind fluid spacing guide</Link> shows
-                how to use the output. Both skill files are available in the{' '}
+                how to use the output.
+            </p>
+
+            <h2>When should you use the fix-spacing skill?</h2>
+            <p>
+                Use <code>fix-spacing</code> when a card feels cramped or gaps vary across
+                components. It uses font sizes, rendered lines and nested boxes to calculate padding
+                and gaps in Tailwind classes, px or rem.
+            </p>
+            <pre>
+                <code>
+                    Fix the padding in the stats cards and check the gaps between labels and values.
+                </code>
+            </pre>
+            <p>
+                See the worked example in the{' '}
+                <Link href="/consistent-padding">card padding guide</Link>. All three skills are
+                available in the{' '}
                 <Link href={`${site.github}/tree/master/skills`}>CSS Clamp repository</Link>.
             </p>
 

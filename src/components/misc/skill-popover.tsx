@@ -28,8 +28,8 @@ const SkillPopover = ({ children, align = 'end' }: Props) => {
                     <div>
                         <p className="text-sm font-medium">CSS Clamp agent skills</p>
                         <p className="mt-1 text-sm text-neutral-500">
-                            Use css-clamp for fluid values and tailwind-spacing for a Tailwind
-                            spacing scale. Works with Claude Code, Cursor and Codex.
+                            Use css-clamp for fluid values, tailwind-spacing for Tailwind scales and
+                            fix-spacing for consistent padding and gaps.
                         </p>
                     </div>
                     <div className="flex items-center gap-2 rounded-lg bg-neutral-950 py-1 pr-1 pl-3 scheme-fixed dark:ring-1 dark:ring-white/10">

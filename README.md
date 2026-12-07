@@ -18,8 +18,9 @@ Guides on [how clamp() works](https://cssclamp.com/guide), [the maths behind it]
 
 - [`css-clamp`](skills/css-clamp/SKILL.md) calculates fluid `clamp()` values for typography, spacing and layout.
 - [`tailwind-spacing`](skills/tailwind-spacing/SKILL.md) generates fluid spacing scales for Tailwind CSS v4 and v3, with named steps and pairs such as `s-m`.
+- [`fix-spacing`](skills/fix-spacing/SKILL.md) calculates padding and gaps from the content in each box, with Tailwind or plain CSS output.
 
-Install both for Claude Code, Codex, Cursor and other agents with the [skills CLI](https://skills.sh).
+Install the skills for Claude Code, Codex, Cursor and other agents with the [skills CLI](https://skills.sh).
 
 ```bash
 npx skills add Willem-Jaap/cssclamp
@@ -32,7 +33,7 @@ You can also install the CSS Clamp plugin from the Claude Code marketplace.
 /plugin install css-clamp@cssclamp
 ```
 
-Try asking “Make the h1 fluid from 36px to 64px” or “Add a fluid Tailwind v4 spacing scale and use `fluid-s-m` for the page gutters.” Find more examples on the [agent skills page](https://cssclamp.com/agent-skills).
+Try asking “Make the h1 fluid from 36px to 64px” or “Fix the padding in these stat cards.” Find more examples on the [agent skills page](https://cssclamp.com/agent-skills).
 
 ## Development
 

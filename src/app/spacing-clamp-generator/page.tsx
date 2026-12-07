@@ -66,6 +66,13 @@ const Page = () => {
                     the <Link href="/tailwind-fluid-spacing">Tailwind fluid spacing guide</Link>{' '}
                     shows how to use them as padding, margin and gap utilities.
                 </p>
+                <p>
+                    To choose the bounds for card padding,{' '}
+                    <Link href="/consistent-padding">
+                        calculate padding from the card’s content
+                    </Link>{' '}
+                    at the narrow and wide layouts.
+                </p>
             </section>
         </GeneratorPage>
     );
