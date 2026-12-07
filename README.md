@@ -14,24 +14,27 @@ Generate fluid CSS `clamp()` values for typography and spacing, with a live prev
 
 Guides on [how clamp() works](https://cssclamp.com/guide), [the maths behind it](https://cssclamp.com/deepdive), [Tailwind CSS](https://cssclamp.com/tailwind), [accessibility](https://cssclamp.com/fluid-typography-accessibility) and more are on the site.
 
-## Agent skill
+## Agent skills
 
-The `css-clamp` skill teaches AI coding agents to generate correct, accessible `clamp()` values. It ships with a script that does the maths, so the agent never works out slopes by hand.
+- [`css-clamp`](skills/css-clamp/SKILL.md) calculates fluid `clamp()` values for typography, spacing and layout.
+- [`tailwind-spacing`](skills/tailwind-spacing/SKILL.md) generates fluid spacing scales for Tailwind CSS v4 and v3, with named steps and pairs such as `s-m`.
+- [`fix-spacing`](skills/fix-spacing/SKILL.md) calculates padding and gaps from the content in each box, with Tailwind or plain CSS output. See the [UI spacing guide](https://cssclamp.com/how-to-determine-spacing) for worked examples.
+- [`nested-radius`](skills/nested-radius/SKILL.md) calculates concentric corners from the outer radius and inset, with CSS and Tailwind output. Try the [nested border radius guide](https://cssclamp.com/nested-border-radius) for visual examples.
 
-Install it for Claude Code, Codex, Cursor and other agents with the [skills CLI](https://skills.sh):
+Install the skills for Claude Code, Codex, Cursor and other agents with the [skills CLI](https://skills.sh).
 
 ```bash
 npx skills add Willem-Jaap/cssclamp
 ```
 
-Or install it as a Claude Code plugin:
+You can also install the CSS Clamp plugin from the Claude Code marketplace.
 
 ```
 /plugin marketplace add Willem-Jaap/cssclamp
 /plugin install css-clamp@cssclamp
 ```
 
-Then ask your agent for things like "make the h1 fluid from 36px to 64px" or "give me a fluid type scale in Tailwind". The skill lives in [`skills/css-clamp`](skills/css-clamp/SKILL.md).
+Try asking “Make the h1 fluid from 36px to 64px” or “Fix the padding in these stat cards.” Find more examples on the [agent skills page](https://cssclamp.com/agent-skills).
 
 ## Development
 

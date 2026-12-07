@@ -63,8 +63,15 @@ const Page = () => {
                 <p>
                     Three tokens cover most layouts: a page gutter, a gap and a card padding. The{' '}
                     <Link href="/examples">dashboard example</Link> shows them working together, and
-                    the <Link href="/tailwind">Tailwind CSS clamp() guide</Link> shows how to turn
-                    them into utilities.
+                    the <Link href="/tailwind-fluid-spacing">Tailwind fluid spacing guide</Link>{' '}
+                    shows how to use them as padding, margin and gap utilities.
+                </p>
+                <p>
+                    To choose the bounds for fluid spacing,{' '}
+                    <Link href="/how-to-determine-spacing">
+                        calculate padding and gaps from your content
+                    </Link>{' '}
+                    at the narrow and wide layouts.
                 </p>
             </section>
         </GeneratorPage>

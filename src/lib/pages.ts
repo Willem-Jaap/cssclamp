@@ -72,6 +72,30 @@ export const guides: PageLink[] = [
         text: 'Fluid font sizes and spacing in Tailwind CSS v4 and v3.',
     },
     {
+        href: '/tailwind-fluid-spacing',
+        label: 'Tailwind fluid spacing',
+        title: 'Fluid spacing in Tailwind CSS',
+        text: 'A shared scale for fluid padding, margins and gaps in Tailwind CSS v4 and v3.',
+    },
+    {
+        href: '/how-to-determine-spacing',
+        label: 'UI spacing',
+        title: 'How to determine spacing in UI design',
+        text: 'Calculate consistent padding and gaps with visual examples for cards, rows and dialogs.',
+    },
+    {
+        href: '/nested-border-radius',
+        label: 'Nested border radius',
+        title: 'How to calculate nested border radius in UI design',
+        text: 'Calculate concentric corners for cards, controls and images with visual examples.',
+    },
+    {
+        href: '/agent-skills',
+        label: 'Agent skills',
+        title: 'CSS Clamp agent skills',
+        text: 'Install coding agent skills for fluid CSS, Tailwind scales, UI spacing and concentric corners.',
+    },
+    {
         href: '/deepdive',
         label: 'Deep dive',
         title: 'The maths behind clamp()',

@@ -20,7 +20,7 @@ const faq: FaqItem[] = [
     },
     {
         question: 'How do I keep nested corners consistent?',
-        answer: 'Give the inner element the outer radius minus the padding between them: border-radius: calc(var(--radius) - var(--padding)). With fluid values for both, the nested corners stay concentric at every width. Wrap it in max(0px, …) so it never goes negative.',
+        answer: 'Give the inner element the outer radius minus the inset between them, including the parent’s padding and border. Use calc() for fluid values and wrap it in max(0px, …) so the corner becomes square when the inset reaches the outer radius.',
     },
     {
         question: 'Should I use a percentage radius instead?',
@@ -62,8 +62,9 @@ const Page = () => {
                         controls like buttons and inputs.
                     </li>
                     <li>
-                        For nested elements, subtract the padding from the outer radius so the
-                        corners stay concentric.
+                        For nested elements, subtract the padding and border from the outer radius.
+                        See the <Link href="/nested-border-radius">nested border radius guide</Link>{' '}
+                        for the formula and worked examples.
                     </li>
                 </ul>
             </section>
