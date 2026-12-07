@@ -10,6 +10,7 @@
 // Example:
 //   node clamp.mjs 16px 64px 320px 1440px
 //   → clamp(1rem, 0.143rem + 4.286vw, 4rem)
+import { formatClamp } from './format-clamp.mjs';
 
 const args = process.argv.slice(2);
 const flags = {};
@@ -62,17 +63,4 @@ if (maxViewport <= minViewport) {
     process.exit(1);
 }
 
-const round = value => parseFloat(value.toFixed(3));
-const rem = px => `${round(px / root)}rem`;
-
-const slope = (maxSize - minSize) / (maxViewport - minViewport);
-const intercept = minSize - slope * minViewport;
-const lower = Math.min(minSize, maxSize);
-const upper = Math.max(minSize, maxSize);
-
-const vw = round(slope * 100);
-const operator = vw < 0 ? '-' : '+';
-
-console.log(
-    `clamp(${rem(lower)}, ${rem(intercept)} ${operator} ${Math.abs(vw)}${unit}, ${rem(upper)})`,
-);
+console.log(formatClamp(minSize, maxSize, minViewport, maxViewport, { root, unit }));
