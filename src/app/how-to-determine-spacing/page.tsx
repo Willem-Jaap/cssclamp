@@ -100,7 +100,9 @@ const Page = () => (
         </p>
         <p>
             For the outer content average, count each child box as one line at its own average font
-            size. The default padding cap is {cap}px.
+            size. The default padding cap is {cap}px. Once the padding is set, use the{' '}
+            <Link href="/nested-border-radius">nested border radius formula</Link> to match the
+            corners of adjacent surfaces.
         </p>
         <SpacingFigure title="Dialog body">
             <SpacingDiagram

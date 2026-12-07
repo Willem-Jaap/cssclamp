@@ -7,7 +7,7 @@ import Prose from '~/components/content/prose';
 import { pageMetadata, site } from '~/lib/site';
 
 const description =
-    'Install the CSS Clamp agent skills for Codex, Claude Code and Cursor. Calculate fluid CSS values, generate Tailwind spacing scales and fix inconsistent padding.';
+    'Install the CSS Clamp agent skills for Codex, Claude Code and Cursor. Calculate fluid CSS values, generate Tailwind spacing scales and fix padding or nested corners.';
 
 const faq: FaqItem[] = [
     {
@@ -29,13 +29,14 @@ const Page = () => {
         <Prose
             eyebrow="Coding agents"
             title="CSS Clamp agent skills"
-            lede="Give your coding agent scripts for fluid CSS values, Tailwind spacing scales and consistent UI spacing."
+            lede="Give your coding agent scripts for fluid CSS values, Tailwind spacing scales, consistent padding and concentric corners."
             article={{ path: '/agent-skills', description }}>
             <h2>How do you install the CSS Clamp skills?</h2>
             <p>
                 Run the skills CLI from your project and select <code>css-clamp</code>,{' '}
-                <code>tailwind-spacing</code> and <code>fix-spacing</code> as needed. The installer
-                lets you choose a supported agent such as Codex, Claude Code or Cursor.
+                <code>tailwind-spacing</code>, <code>fix-spacing</code> and{' '}
+                <code>nested-radius</code> as needed. The installer lets you choose a supported
+                agent such as Codex, Claude Code or Cursor.
             </p>
             <pre>
                 <code>npx skills add Willem-Jaap/cssclamp</code>
@@ -91,7 +92,21 @@ Use 16px to 20px for the base step and apply fluid-s-m to the page gutters.`}</c
             </pre>
             <p>
                 See the worked examples in the{' '}
-                <Link href="/how-to-determine-spacing">UI spacing guide</Link>. All three skills are
+                <Link href="/how-to-determine-spacing">UI spacing guide</Link>.
+            </p>
+
+            <h2>When should you use the nested-radius skill?</h2>
+            <p>
+                Use <code>nested-radius</code> when rounded corners don’t line up. It measures the
+                inset between boxes, subtracts it from the outer radius and suggests CSS lengths or
+                Tailwind classes.
+            </p>
+            <pre>
+                <code>Make the corners of the settings panel concentric with the card.</code>
+            </pre>
+            <p>
+                Try the calculator in the{' '}
+                <Link href="/nested-border-radius">nested border radius guide</Link>. The skills are
                 available in the{' '}
                 <Link href={`${site.github}/tree/master/skills`}>CSS Clamp repository</Link>.
             </p>

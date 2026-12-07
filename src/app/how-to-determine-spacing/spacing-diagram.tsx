@@ -45,9 +45,8 @@ const Layout = ({ row, items, gaps }: LayoutProps) => {
                         <span
                             className={styles.gap}
                             aria-hidden
-                            style={{ '--band': length(gap.px) } as CSSProperties}>
-                            <span className={styles.tag}>{label(row ? 'gap-x' : 'gap', gap)}</span>
-                        </span>
+                            style={{ '--band': length(gap.px) } as CSSProperties}
+                        />
                     )}
                     {item}
                 </div>
@@ -85,11 +84,7 @@ const SampleBox = ({ box, result }: { box: ExampleBox; result: SpacingResult }) 
 
     return padding ? (
         <div className={styles.surface} style={{ '--inset': length(padding.px) } as CSSProperties}>
-            {padding.px > 0 && (
-                <div className={styles.padding} aria-hidden>
-                    <span className={styles.tag}>{label('p', padding)}</span>
-                </div>
-            )}
+            {padding.px > 0 && <div className={styles.padding} aria-hidden />}
             {layout}
         </div>
     ) : (

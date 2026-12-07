@@ -84,10 +84,16 @@ export const guides: PageLink[] = [
         text: 'Calculate consistent padding and gaps with visual examples for cards, rows and dialogs.',
     },
     {
+        href: '/nested-border-radius',
+        label: 'Nested border radius',
+        title: 'How to calculate nested border radius in UI design',
+        text: 'Calculate concentric corners for cards, controls and images with visual examples.',
+    },
+    {
         href: '/agent-skills',
         label: 'Agent skills',
         title: 'CSS Clamp agent skills',
-        text: 'Install coding agent skills for fluid CSS, Tailwind scales and consistent UI spacing.',
+        text: 'Install coding agent skills for fluid CSS, Tailwind scales, UI spacing and concentric corners.',
     },
     {
         href: '/deepdive',
