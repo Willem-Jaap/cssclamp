@@ -1,6 +1,6 @@
 'use client';
 
-import { SparklesIcon } from 'lucide-react';
+import { BotIcon } from 'lucide-react';
 import Link from 'next/link';
 
 import NumberInput from '~/components/form/number-input';
@@ -240,7 +240,7 @@ const Actions = () => {
                     <button
                         type="button"
                         className="flex items-center gap-1.5 self-start text-xs text-neutral-500 transition-colors hover:text-neutral-950">
-                        <SparklesIcon size={12} />
+                        <BotIcon size={12} />
                         Install the agent skill
                     </button>
                 </SkillPopover>

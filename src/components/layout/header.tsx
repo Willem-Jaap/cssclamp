@@ -1,4 +1,4 @@
-import { SparklesIcon } from 'lucide-react';
+import { BotIcon } from 'lucide-react';
 import Link from 'next/link';
 
 import MobileNav from '~/components/layout/mobile-nav';
@@ -35,7 +35,7 @@ const Header = () => {
                         <button
                             type="button"
                             className="flex h-8 items-center gap-2 rounded-md bg-neutral-950 px-3 text-sm font-medium text-white transition-colors hover:bg-neutral-800 max-sm:w-8 max-sm:justify-center max-sm:px-0">
-                            <SparklesIcon size={14} />
+                            <BotIcon size={14} />
                             <span className="max-sm:sr-only">Agent skills</span>
                         </button>
                     </SkillPopover>
