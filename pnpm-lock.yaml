@@ -36,8 +36,8 @@ importers:
         specifier: ^0.5.2
         version: 0.5.2
       eyes-next:
-        specifier: ^0.4.0
-        version: 0.4.0(next@16.4.6(@babel/core@7.29.13)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+        specifier: ^0.8.0
+        version: 0.8.0(next@16.4.6(@babel/core@7.29.13)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
       gsap:
         specifier: ^3.15.0
         version: 3.15.0
@@ -1650,19 +1650,19 @@ packages:
     resolution: {integrity: sha512-kVscqXk4OCp68SZ0dkgEKVi6/8ij300KBWTJq32P/dYeWTSwK41WyTxalN1eRmA5Z9UU/LX9D7FWSmV9SAYx6g==}
     engines: {node: '>=0.10.0'}
 
-  eyes-next@0.4.0:
-    resolution: {integrity: sha512-lBWohuljADenWA9QtqewlFG6nEq0qHM+Z6tx6K0WJEBF0gEha3dBv2iPzxexZidvv/yQG2EEvgf8nUdpD3DRtw==}
+  eyes-next@0.8.0:
+    resolution: {integrity: sha512-Sq6jS/MUMZL4EnaSjZdmP8TZD++oT4X0fCCFJYQaa9VwGGxYYAOttvP42uCuBoh51OxIuHEbWtAgWwh4cwyh7Q==}
     peerDependencies:
       next: '>=14'
       react: '>=18'
 
-  eyes-react@0.4.0:
-    resolution: {integrity: sha512-QfsBHiwN4U51uTXMGExSFeAfA3QMiEWp6TTpTp7Ycxre7XliAoHSq8bYF9MvWovkxjafsOyaU6CTg46u3gZfqA==}
+  eyes-react@0.8.0:
+    resolution: {integrity: sha512-K73pQSyuWlnblX2F6VTA0QWYc5R0a5iJ8owqSGMK+n/GhEy46PRBQBlAzih3xI/6uZZz/voK8cVLvldY6I+mqw==}
     peerDependencies:
       react: '>=18'
 
-  eyes-types@0.4.0:
-    resolution: {integrity: sha512-sW9BNA8HqE+KR64KXd8GYfDWe6+ylmTyiXw8eE5YP9xwtcIQloYi8ukRJTQy4GoJ7imxgpf8LrI/ETWs2HgO2Q==}
+  eyes-types@0.8.0:
+    resolution: {integrity: sha512-qgSsOdP3k9xHhruNR4XylMOvoLNDjKKso2fgnmrn/Tb9hT1k8u8q5CYvU0RADOx+jOZodRIDoR0w5twTq+kIqw==}
 
   fast-deep-equal@3.1.3:
     resolution: {integrity: sha512-f3qQ9oQy9j2AhBe/H9VC91wLmKBCCU/gDOnKNAYG5hswO7BLKj09Hc5HYNz9cGI++xlpDCIgDaitVs03ATR84Q==}
@@ -4298,18 +4298,18 @@ snapshots:
 
   esutils@2.0.3: {}
 
-  eyes-next@0.4.0(next@16.4.6(@babel/core@7.29.13)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1):
+  eyes-next@0.8.0(next@16.4.6(@babel/core@7.29.13)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1):
     dependencies:
-      eyes-react: 0.4.0(react@19.3.1)
+      eyes-react: 0.8.0(react@19.3.1)
       next: 16.4.6(@babel/core@7.29.13)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
 
-  eyes-react@0.4.0(react@19.3.1):
+  eyes-react@0.8.0(react@19.3.1):
     dependencies:
-      eyes-types: 0.4.0
+      eyes-types: 0.8.0
       react: 19.3.1
 
-  eyes-types@0.4.0: {}
+  eyes-types@0.8.0: {}
 
   fast-deep-equal@3.1.3: {}
 
