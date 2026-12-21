@@ -21,7 +21,7 @@ const Logo = ({ inverted = false }: Props) => {
                     alt=""
                     width={28}
                     height={28}
-                    priority
+                    preload
                     className="size-7 transition-transform duration-300 ease-out group-hover:scale-110"
                 />
             </span>
