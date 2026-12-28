@@ -43,7 +43,7 @@
         "@types/react-dom": "^19.3.0",
         "eslint": "^9.39.5",
         "eslint-config-next": "^16.5.1",
-        "eslint-config-prettier": "^10.1.9",
+        "eslint-config-prettier": "^10.2.0",
         "eslint-plugin-react": "^7.37.5",
         "postcss": "^8.5.34",
         "prettier": "^3.10.3",
